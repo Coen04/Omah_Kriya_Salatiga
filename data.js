@@ -26,7 +26,7 @@ const WORKSHOP = [
 const SUB_BANONA=["Semua Banona","Roti & Kue","Kopi Klasik","Signature","Matcha","Non-Kopi","Add-on Butter"];
 const IMG_BANONA={
  "Banana Bread Original (per slice)":"img/banona-banana-bread-original.jpeg",
- "Banana Bread Cheese (per slice)":"img/banona-banana-bread-cheese.jpeg",
+ "Banana Bread Cheese (per slice)":"banona-banana-bread-cheese.jpeg",
  "Cookies Nutella":"img/banona-cookies-nutella.jpeg",
  "Tiramisu":"img/banona-tiramisu.jpeg",
  "Cheese Cake Brownies":"img/banona-cheese-cake-brownies.jpeg",
